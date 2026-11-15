@@ -18,9 +18,8 @@ date: 2026-11-15
 
 ## Ingrediencie
 
-- **1 PL** / Petržlenová vňať
 - **1 ČL** / Citrónová šťava
-- **1 PL** / Majonéza
+- **2 PL** / Majonéza
 - **2 štipka** / Soľ
 - **1 štipka** / Čierne korenie
 - **1 ks** / Cibuľa
