@@ -4,6 +4,7 @@ description: Chutná a nenáročná pochutina, ktorá vás okúzli svojou jedine
 poster: /images/zapekane-cestoviny/poster.webp
 categories:
   - bezmäsité jedlá
+  - cestoviny
 servings:
   unit: portions
   count: 2
